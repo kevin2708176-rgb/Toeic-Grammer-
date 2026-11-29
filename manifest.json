@@ -1,0 +1,18 @@
+{
+  "name": "TOEIC 语法闯关 · 200题移动版",
+  "short_name": "TOEIC语法",
+  "description": "10大托业核心语法点 · 200道真题题库 · 8题合格闯关 · 智能错题本",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
